@@ -1,0 +1,5 @@
+.lesson-row { border: 1px solid var(--border); border-radius: .9rem; background: #fff; }
+.lesson-row.is-complete { border-left: 4px solid var(--success); }
+.forum-topic { cursor: pointer; transition: border-color .15s ease, box-shadow .15s ease; }
+.forum-topic:hover { border-color: #93c5fd; box-shadow: 0 8px 20px #0f172a0b; }
+.profile-avatar { display: grid; place-items: center; width: 76px; height: 76px; border-radius: 50%; background: var(--light-blue); color: var(--primary); font-size: 2rem; }

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Belajar HTML, CSS, dan JavaScript dari nol melalui jalur belajar terstruktur dan proyek praktik.">
+  <title>CodeStart — Mulai Belajar Coding dari Nol</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-layout="home" data-page="home">
+  <nav class="navbar navbar-expand-lg landing-nav sticky-top border-bottom">
+    <div class="container py-2">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><span class="brand-mark"><i class="bi bi-code-slash"></i></span><span class="brand-name">CodeStart</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#homeNav" aria-label="Buka navigasi"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="homeNav">
+        <div class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <a class="nav-link" href="#jalur">Jalur belajar</a><a class="nav-link" href="#proyek">Proyek</a><a class="nav-link" href="#komunitas">Komunitas</a>
+          <a class="btn btn-outline-primary rounded-pill px-3 mt-2 mt-lg-0" href="pages/admin/dashboard.html">Area Admin</a>
+          <a class="btn btn-primary rounded-pill px-4 mt-2 mt-lg-0" href="pages/user/dashboard.html">Mulai Belajar <i class="bi bi-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <header class="container py-5 py-lg-6">
+    <div class="row align-items-center g-5 py-lg-4">
+      <div class="col-lg-6">
+        <span class="tag mb-3"><i class="bi bi-stars"></i> PLATFORM BELAJAR UNTUK PEMULA</span>
+        <h1 class="display-4 fw-bold lh-sm mb-3">Dari baris kode pertama, jadi <span class="text-primary">karya nyata.</span></h1>
+        <p class="lead text-muted mb-4">Belajar web development dengan langkah yang jelas. Pahami HTML, percantik dengan CSS, lalu buat halamanmu interaktif menggunakan JavaScript.</p>
+        <div class="d-flex flex-wrap gap-3"><a class="btn btn-primary btn-lg rounded-3 px-4" href="pages/user/dashboard.html">Mulai belajar gratis <i class="bi bi-arrow-right ms-1"></i></a><a class="btn btn-light border btn-lg rounded-3 px-4" href="#jalur">Jelajahi kurikulum</a></div>
+        <div class="d-flex flex-wrap gap-4 mt-4 text-muted small"><span><i class="bi bi-check-circle-fill text-success me-1"></i>Ramah pemula</span><span><i class="bi bi-check-circle-fill text-success me-1"></i>Belajar sambil praktik</span><span><i class="bi bi-check-circle-fill text-success me-1"></i>Progres tersimpan</span></div>
+      </div>
+      <div class="col-lg-6"><div class="hero-visual p-4 p-md-5"><div class="hero-orb"></div><div class="hero-code">
+        <div class="d-flex justify-content-between align-items-center border-bottom pb-3 mb-3"><div class="d-flex gap-2"><i class="bi bi-circle-fill text-danger"></i><i class="bi bi-circle-fill text-warning"></i><i class="bi bi-circle-fill text-success"></i></div><span class="tag">index.html</span></div>
+        <pre class="code-block mb-3"><code>&lt;!doctype html&gt;
+&lt;html lang="id"&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Halo, dunia!&lt;/h1&gt;
+    &lt;p&gt;Aku sedang belajar coding.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        <div class="d-flex align-items-center gap-3 p-3 rounded-3 bg-light"><span class="icon-tile"><i class="bi bi-check-lg"></i></span><div><strong>Website pertamamu</strong><small class="d-block text-muted">Dimulai dari satu langkah kecil.</small></div></div>
+      </div></div></div>
+    </div>
+  </header>
+  <section id="jalur" class="section-space bg-white"><div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width:640px"><span class="eyebrow">Jalur belajar</span><h2 class="fw-bold mt-2">Belajar tahap demi tahap</h2><p class="text-muted">Ikuti kurikulum terstruktur dari fondasi web sampai interaktivitas.</p></div>
+    <div class="row g-4">
+      <div class="col-md-4"><article class="surface-card hover-card h-100 p-4"><div class="icon-tile mb-3"><i class="bi bi-filetype-html"></i></div><span class="tag mb-3">TAHAP 01</span><h3 class="h4 fw-bold">HTML</h3><p class="text-muted">Bangun struktur halaman dengan elemen semantik, teks, tautan, gambar, dan formulir.</p><a href="pages/user/tutorials.html" class="fw-semibold text-decoration-none">Pelajari HTML <i class="bi bi-arrow-right"></i></a></article></div>
+      <div class="col-md-4"><article class="surface-card hover-card h-100 p-4"><div class="icon-tile mb-3"><i class="bi bi-palette"></i></div><span class="tag mb-3">TAHAP 02</span><h3 class="h4 fw-bold">CSS</h3><p class="text-muted">Atur warna, tipografi, layout, dan desain responsif agar halaman tampil menarik.</p><a href="pages/user/tutorials.html" class="fw-semibold text-decoration-none">Pelajari CSS <i class="bi bi-arrow-right"></i></a></article></div>
+      <div class="col-md-4"><article class="surface-card hover-card h-100 p-4"><div class="icon-tile mb-3"><i class="bi bi-braces"></i></div><span class="tag mb-3">TAHAP 03</span><h3 class="h4 fw-bold">JavaScript</h3><p class="text-muted">Tambahkan logika, respons tombol, dan interaksi nyata ke dalam website.</p><a href="pages/user/tutorials.html" class="fw-semibold text-decoration-none">Pelajari JavaScript <i class="bi bi-arrow-right"></i></a></article></div>
+    </div><div class="text-center mt-4"><a class="btn btn-outline-primary rounded-pill px-4" href="pages/user/learning-path.html">Lihat jalur belajar lengkap</a></div>
+  </div></section>
+  <section id="proyek" class="section-space"><div class="container"><div class="row align-items-center g-5">
+    <div class="col-lg-5"><span class="eyebrow">Belajar sambil praktik</span><h2 class="fw-bold mt-2">Ubah materi jadi proyek yang bisa kamu banggakan.</h2><p class="text-muted">Terapkan materi melalui tantangan bertahap, mulai dari website profil sampai aplikasi interaktif.</p><a class="btn btn-primary rounded-3 px-4" href="pages/user/projects.html">Jelajahi proyek</a></div>
+    <div class="col-lg-7"><div class="row g-3"><div class="col-sm-6"><article class="surface-card hover-card p-4 h-100"><div class="icon-tile mb-3"><i class="bi bi-person-vcard"></i></div><span class="tag">HTML + CSS</span><h3 class="h5 fw-bold mt-3">Website Profil Pribadi</h3><p class="small text-muted mb-0">Kenalkan dirimu lewat halaman web pertamamu.</p></article></div><div class="col-sm-6"><article class="surface-card hover-card p-4 h-100"><div class="icon-tile mb-3"><i class="bi bi-check2-square"></i></div><span class="tag">HTML + CSS + JS</span><h3 class="h5 fw-bold mt-3">To-Do List Interaktif</h3><p class="small text-muted mb-0">Buat daftar tugas yang merespons setiap aksi.</p></article></div></div></div>
+  </div></div></section>
+  <section id="komunitas" class="section-space bg-white"><div class="container"><div class="soft-panel p-4 p-lg-5"><div class="row align-items-center g-4">
+    <div class="col-lg-7"><span class="eyebrow">Belajar bersama</span><h2 class="fw-bold mt-2">Kamu tidak belajar sendirian.</h2><p class="text-muted mb-0">Diskusikan kendala, berbagi solusi, dan rayakan pencapaian bersama komunitas CodeStart.</p></div>
+    <div class="col-lg-5 d-flex flex-wrap gap-2 justify-content-lg-end"><a href="pages/user/forum.html" class="btn btn-primary rounded-3 px-4"><i class="bi bi-chat-dots me-1"></i> Buka forum</a><a href="pages/user/certificates.html" class="btn btn-light border rounded-3 px-4"><i class="bi bi-award me-1"></i> Lihat sertifikat</a></div>
+  </div></div></div></section>
+  <section class="py-5"><div class="container text-center"><h2 class="h3 fw-bold">Siap memulai perjalanan coding-mu?</h2><p class="text-muted">Buat kemajuan pertamamu hari ini, satu materi setiap langkah.</p><a class="btn btn-primary btn-lg rounded-3 px-4" href="pages/user/dashboard.html">Masuk ke dashboard</a></div></section>
+  <footer class="footer py-4"><div class="container d-flex flex-column flex-md-row justify-content-between gap-2"><span>© 2026 CodeStart · Prototipe pembelajaran front-end</span><a href="pages/admin/dashboard.html">Masuk sebagai administrator <i class="bi bi-arrow-right"></i></a></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="js/main.js"></script>
+</body></html>
